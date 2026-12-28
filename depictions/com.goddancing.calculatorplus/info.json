@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### CalculatorPlus\n\n整合计算历史记录、单位/汇率换算与独立设置面板的 iOS 计算器增强插件。\n\n#### 主要功能\n- 计算历史记录查看、复制与自动清理\n- 单位与汇率换算，支持多汇率源异步更新、本地缓存与回退\n- 常用单位收藏 / 取消收藏\n- 独立设置面板，支持中英文热切换\n\n#### 兼容范围\n- 最低系统：iOS 14.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "markdown": "### CalculatorPlus\n\n整合计算历史记录、单位/汇率换算与独立设置面板的 iOS 计算器增强越狱插件。\n\n#### 主要功能\n- **历史记录**：记录计算公式与结果，支持点击回填、侧滑/长按复制、删除单条或全部清空\n- **单位与汇率换算**：覆盖系统 `Calculate.framework` 内置全部单位分类与货币换算，支持双向切换与搜索\n- **常用单位收藏**：单位选择列表左滑收藏 / 取消收藏，按分类独立置顶显示\n- **多汇率数据源**：支持 `exchangerate.fun`、`open.er-api.com`、`Frankfurter (ECB)`、Apple 原生 `CurrencyCache` 及自定义 API URL（异步拉取 + 本地缓存 + 失败回退）\n- **独立设置面板**：支持独立开关、历史自动清除与保留天数配置、实时热切换简体中文 / English / 跟随系统\n- **旧数据兼容迁移**：首次启动自动尝试从原插件导入历史记录与换算单位配置\n\n#### 安装后提示\n1. 与原插件 `com.fiore.calculatorhistory`、`com.fiore.calculatorconverter` 存在 Hook 冲突，请先手动卸载（`control` 已声明 Conflicts）\n2. 安装脚本会自动重启 `Preferences` 与 `Calculator`，完成后即可在「设置 → CalculatorPlus」中配置\n\n#### 兼容范围\n- 系统版本：iOS 14.0 – 16.x（兼顾 iOS 17）\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）\n- 依赖：`mobilesubstrate`、`preferenceloader`\n\n#### 致谢\n基于 Donato Fiore 的 CalculatorHistory 与 CalculatorConverter 整合与修复（开源协议边界见仓库 `NOTICE`）。",
           "useSpacing": true
         },
         {
@@ -50,7 +50,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 首个公开开源版本\n- 整合计算历史记录与单位/汇率换算\n- 支持多汇率源、本地缓存与自动回退\n- 支持常用单位收藏与中英文热切换",
+          "markdown": "- 首个公开开源版本\n- 整合计算历史记录、单位/汇率换算与独立设置面板，修复双插件导航栏冲突\n- 修复打开计算器动画丢失、RootHide 路径崩溃、历史格式化与侧滑复制崩溃等问题\n- 支持多汇率源异步拉取、本地缓存、自动回退及 2～6 位自适应小数精度\n- 支持常用单位收藏与中英文实时热切换\n- 新增 `postinst` 自动重启 `Preferences` 与 `Calculator`，优化按钮点击响应速度",
           "useSpacing": true
         }
       ]
