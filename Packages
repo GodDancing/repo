@@ -1,0 +1,108 @@
+Package: com.goddancing.amcrossfade
+Version: 1.0.16-4+debug
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 1036
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16-4+debug_iphoneos-arm64.deb
+Size: 153860
+MD5sum: aad8cc4b23ddcf1fb1024f6f698662e7
+SHA1: c3fedb466d59ce752151255b1c99fef15f9f085a
+SHA256: 1a9e2ae722296d61184d9c34d3c700eb67a0b4b4cd68852daa78c442301b7a39
+Section: Tweaks
+Description: Apple Music 交叉渐入渐出模块：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线
+Author: GodDancing
+Icon: icon.png
+Name: Crossfade
+
+Package: com.goddancing.amcrossfade
+Version: 1.0.16-5+debug
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 1056
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16-5+debug_iphoneos-arm64e.deb
+Size: 154382
+MD5sum: 4cc856f3821d9fe0556e2116f0321a0b
+SHA1: 95141031fde2956827449c14b69a5017459da28d
+SHA256: a98cbf7598a690a841db739b39fa8938e1881fa7cd0fa6cfe964450b5177db93
+Section: Tweaks
+Description: Apple Music 交叉渐入渐出模块：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线
+Author: GodDancing
+Icon: icon.png
+Name: Crossfade
+
+Package: com.goddancing.calculatorplus
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 852
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fiore.calculatorhistory, com.fiore.calculatorconverter
+Filename: debs/synced/CalculatorPlus/com.goddancing.calculatorplus_1.0.6_iphoneos-arm64e.deb
+Size: 133420
+MD5sum: d9c9989e38c5c7eee3a25dced7a7615e
+SHA1: e779a3275f8dfeef4dd75a7f437ecf8ef2cc5312
+SHA256: 13f729bfa81abd4b46b0fb082a89b04815b6dced54395fe3379cf70d7403e0a6
+Section: Tweaks
+Description: 整合计算历史记录、单位/汇率换算与设置面板的 iOS 计算器增强插件，支持多汇率源与自动清理。
+Author: GodDancing
+Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
+Name: CalculatorPlus
+
+Package: com.goddancing.calculatorplus
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 868
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fiore.calculatorhistory, com.fiore.calculatorconverter
+Filename: debs/synced/CalculatorPlus/com.goddancing.calculatorplus_1.0.6_iphoneos-arm64.deb
+Size: 133768
+MD5sum: 5a7f4702f16cf7d355fef1a2a2e2ced7
+SHA1: c5fdefd905db555a582b54672ec1ae70f5b00455
+SHA256: 3ae19c2e0abb7d48e8711d27950ad7e178702db0166daa11c4e28304b2ba8e73
+Section: Tweaks
+Description: 整合计算历史记录、单位/汇率换算与设置面板的 iOS 计算器增强插件，支持多汇率源与自动清理。
+Author: GodDancing
+Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
+Name: CalculatorPlus
+
+Package: com.goddancing.translyric
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 1988
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.akeboshi.translyrics
+Filename: debs/synced/TransLyric-Enhanced/com.goddancing.translyric_1.0.5_iphoneos-arm64e.deb
+Size: 435650
+MD5sum: 7da4227f7bbaa495578708694a61bd37
+SHA1: d4c36cf462c48f095fa9961be51dba5fc17293ed
+SHA256: 80596639e42881edb8322b8dfa0e4b10fa9a72efcc8f52786dcacbd383751d07
+Section: Tweaks
+Description: 适用于 iOS Apple Music 的歌词翻译与逐行/逐字歌词增强越狱插件。
+Author: GodDancing
+Icon: https://raw.githubusercontent.com/GodDancing/TransLyric-Enhanced/main/icon.png
+Name: TransLyric Enhanced
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.translyric/info.json
+
+Package: com.goddancing.translyric
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 2020
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.akeboshi.translyrics
+Filename: debs/synced/TransLyric-Enhanced/com.goddancing.translyric_1.0.5_iphoneos-arm64.deb
+Size: 432500
+MD5sum: d9e2d332f0ea0093f2e85daca1139ebe
+SHA1: 814c4c8edb92fe379a56f0f55720ae49631f2584
+SHA256: 3eded0270f3d00070ea1e0a4a52fdc17adaafa8ff034c63d0557e4a2f72f2ddf
+Section: Tweaks
+Description: 适用于 iOS Apple Music 的歌词翻译与逐行/逐字歌词增强越狱插件。
+Author: GodDancing
+Icon: https://raw.githubusercontent.com/GodDancing/TransLyric-Enhanced/main/icon.png
+Name: TransLyric Enhanced
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.translyric/info.json
+
