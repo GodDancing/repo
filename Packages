@@ -34,40 +34,6 @@ Icon: https://raw.githubusercontent.com/GodDancing/AMCrossfade/main/icon.png
 Name: AMCrossfade
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.amcrossfade/info.json
 
-Package: com.goddancing.amcrossfade
-Version: 1.0.16-4+debug
-Architecture: iphoneos-arm64
-Maintainer: GodDancing
-Installed-Size: 1036
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16-4+debug_iphoneos-arm64.deb
-Size: 153860
-MD5sum: aad8cc4b23ddcf1fb1024f6f698662e7
-SHA1: c3fedb466d59ce752151255b1c99fef15f9f085a
-SHA256: 1a9e2ae722296d61184d9c34d3c700eb67a0b4b4cd68852daa78c442301b7a39
-Section: Tweaks
-Description: Apple Music 交叉渐入渐出模块：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线
-Author: GodDancing
-Icon: icon.png
-Name: Crossfade
-
-Package: com.goddancing.amcrossfade
-Version: 1.0.16-5+debug
-Architecture: iphoneos-arm64e
-Maintainer: GodDancing
-Installed-Size: 1056
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16-5+debug_iphoneos-arm64e.deb
-Size: 154382
-MD5sum: 4cc856f3821d9fe0556e2116f0321a0b
-SHA1: 95141031fde2956827449c14b69a5017459da28d
-SHA256: a98cbf7598a690a841db739b39fa8938e1881fa7cd0fa6cfe964450b5177db93
-Section: Tweaks
-Description: Apple Music 交叉渐入渐出模块：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线
-Author: GodDancing
-Icon: icon.png
-Name: Crossfade
-
 Package: com.goddancing.calculatorplus
 Version: 1.0.6
 Architecture: iphoneos-arm64
