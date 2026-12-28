@@ -1,0 +1,8 @@
+Origin: GodDancing's Repo
+Label: GodDancing's Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: GodDancing 的开源 iOS 越狱插件源（Rootless / RootHide）
