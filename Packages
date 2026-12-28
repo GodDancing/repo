@@ -108,3 +108,37 @@ Icon: https://raw.githubusercontent.com/GodDancing/TransLyric-Enhanced/main/icon
 Name: TransLyric Enhanced
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.translyric/info.json
 
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/synced/SecurityFixes-RootHide/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 3306
+MD5sum: 03087e57d4c1abb1f90fd291f1e12637
+SHA1: 41946b4308f77189390a76e3092bbac3b23a8240
+SHA256: cd8cd0fb13eef1d40d2b15f62374978baa7837cf93e3f7d4212cc16ac5fe3513
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.icraze.boringsslcertfix/info.json
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/synced/SecurityFixes-RootHide/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 3750
+MD5sum: 0bbfbd37a97a83f3443d27bf6bd7c579
+SHA1: e774edb5a82a937acb215b7994ed3ee47537c904
+SHA256: 44f544f24a9075833e93efddd6537428277f5b1453e8daab90c1e42e9b6e10f9
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.icraze.mobilebackupfix/info.json
+
