@@ -1,0 +1,59 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#007AFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### MuseFK\n\n绕过 **Muse from Meta** (`com.facebook.hatch`) 的 iOS 系统版本检测与强制更新弹窗。\n\n#### 主要功能\n- 仅作用于 `com.facebook.hatch`，不影响其他应用与系统服务\n- 伪装系统版本信息（`UIDevice`、`NSProcessInfo`、`SystemVersion.plist`、`sysctl` / `sysctlbyname`、`uname`、`_CFCopySystemVersionDictionary`）\n- 兼容处理 Meta 内部版本检测符号（如存在时动态 Hook）\n- 拦截并跳过 `HCHOSUpdateWallViewController` 系统更新提示弹窗\n\n#### 兼容范围\n- 最低系统：iOS 14.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub 开源仓库",
+          "action": "https://github.com/GodDancing/MuseFK",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.3.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首次开源发布并接入 GodDancing's Repo，支持 Rootless / RootHide 双架构。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

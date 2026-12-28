@@ -38,6 +38,7 @@ jobs:
             "GodDancing/TransLyric-Enhanced"
             "GodDancing/AMCrossfade"
             "GodDancing/SecurityFixes-RootHide"
+            "GodDancing/MuseFK"
           )
 
           mkdir -p debs/synced debs/manual
