@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       sync_releases:
-        description: '从 3 个插件仓库最新 Release 同步 .deb 到 debs/synced/'
+        description: '从已注册插件仓库最新 Release 同步 .deb 到 debs/synced/'
         required: false
         default: true
         type: boolean
@@ -37,6 +37,7 @@ jobs:
             "GodDancing/CalculatorPlus"
             "GodDancing/TransLyric-Enhanced"
             "GodDancing/AMCrossfade"
+            "GodDancing/SecurityFixes-RootHide"
           )
 
           mkdir -p debs/synced debs/manual

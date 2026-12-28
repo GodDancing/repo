@@ -1,0 +1,65 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#007AFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### MobileBackupFix (RootHide)\n\n回移植 CVE-2026-145459（iOS 27.3.1）的 MobileBackup SQLite 处理修复至较旧 iOS 版本。\n\n#### 来源说明\n- 上游项目：[iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix)\n- 原作者：iCraze\n- 本源仅提供 **RootHide（`iphoneos-arm64e`）** 适配构建\n\n#### 兼容范围\n- 目标进程：`backupd`、`BackupAgent2`\n- 支持架构：仅 RootHide（`iphoneos-arm64e`）\n\n#### 安装后提示\n- 安装后重启 `backupd` / `BackupAgent2` 或重启设备以生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "RootHide 构建仓库",
+          "action": "https://github.com/GodDancing/SecurityFixes-RootHide",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "上游开源仓库",
+          "action": "https://github.com/iCrazeiOS/MobileBackupFix",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "iCraze"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "仅 RootHide (arm64e)"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 收录 RootHide（`iphoneos-arm64e`）构建版本（基于上游 v1.0）",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
