@@ -1,0 +1,60 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://raw.githubusercontent.com/GodDancing/AMCrossfade/main/header.png",
+  "tintColor": "#FA2D48",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### AMCrossfade\n\nApple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能。\n\n#### 主要功能\n- 支持自动分析与手动模式\n- 四种切歌渐变曲线可选\n- 内置「杜比全景声策略」：解决立体声与杜比全景声（空间音频）切歌时的声道 / 采样率重配卡顿\n\n#### 兼容范围\n- 最低系统：iOS 14.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub 开源仓库",
+          "action": "https://github.com/GodDancing/AMCrossfade",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0.16"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.16",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增 Rootless 无根越狱支持（`roothide` 与 `rootless` 双方案打包）\n- 新增「杜比全景声策略」（跳过渐变 / 强制重采样 48kHz / 强制关闭杜比与空间音频）\n- 核心引擎与状态同步优化",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
