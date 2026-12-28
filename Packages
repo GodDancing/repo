@@ -1,4 +1,40 @@
 Package: com.goddancing.amcrossfade
+Version: 1.0.16
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 660
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16_iphoneos-arm64.deb
+Size: 101904
+MD5sum: 23308f6c0651590c68f3baa731db2fc0
+SHA1: c650fd818bd9a86801f7ebd7550b6451ea3c63a8
+SHA256: 096659d31fb814804526eac2d92e04f91276d86128d98ea5248b6f7dcbcd79dc
+Section: Tweaks
+Description: Apple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线。
+Author: GodDancing
+Icon: https://raw.githubusercontent.com/GodDancing/AMCrossfade/main/icon.png
+Name: AMCrossfade
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.amcrossfade/info.json
+
+Package: com.goddancing.amcrossfade
+Version: 1.0.16
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 660
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16_iphoneos-arm64e.deb
+Size: 101938
+MD5sum: bc4f70a809717ec0bce6c5e9460d7338
+SHA1: 3f8f36408c8672d2e9ad294496feea77842cd384
+SHA256: feb7b4d8535f46ba68f1df49e9fac3be14b9d7298f3c09a25702f78f16fa4e71
+Section: Tweaks
+Description: Apple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线。
+Author: GodDancing
+Icon: https://raw.githubusercontent.com/GodDancing/AMCrossfade/main/icon.png
+Name: AMCrossfade
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.amcrossfade/info.json
+
+Package: com.goddancing.amcrossfade
 Version: 1.0.16-4+debug
 Architecture: iphoneos-arm64
 Maintainer: GodDancing
@@ -34,24 +70,6 @@ Name: Crossfade
 
 Package: com.goddancing.calculatorplus
 Version: 1.0.6
-Architecture: iphoneos-arm64e
-Maintainer: GodDancing
-Installed-Size: 852
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.fiore.calculatorhistory, com.fiore.calculatorconverter
-Filename: debs/synced/CalculatorPlus/com.goddancing.calculatorplus_1.0.6_iphoneos-arm64e.deb
-Size: 133420
-MD5sum: d9c9989e38c5c7eee3a25dced7a7615e
-SHA1: e779a3275f8dfeef4dd75a7f437ecf8ef2cc5312
-SHA256: 13f729bfa81abd4b46b0fb082a89b04815b6dced54395fe3379cf70d7403e0a6
-Section: Tweaks
-Description: 整合计算历史记录、单位/汇率换算与设置面板的 iOS 计算器增强插件，支持多汇率源与自动清理。
-Author: GodDancing
-Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
-Name: CalculatorPlus
-
-Package: com.goddancing.calculatorplus
-Version: 1.0.6
 Architecture: iphoneos-arm64
 Maintainer: GodDancing
 Installed-Size: 868
@@ -68,24 +86,23 @@ Author: GodDancing
 Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
 Name: CalculatorPlus
 
-Package: com.goddancing.translyric
-Version: 1.0.5
+Package: com.goddancing.calculatorplus
+Version: 1.0.6
 Architecture: iphoneos-arm64e
 Maintainer: GodDancing
-Installed-Size: 1988
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.akeboshi.translyrics
-Filename: debs/synced/TransLyric-Enhanced/com.goddancing.translyric_1.0.5_iphoneos-arm64e.deb
-Size: 435650
-MD5sum: 7da4227f7bbaa495578708694a61bd37
-SHA1: d4c36cf462c48f095fa9961be51dba5fc17293ed
-SHA256: 80596639e42881edb8322b8dfa0e4b10fa9a72efcc8f52786dcacbd383751d07
+Installed-Size: 852
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.fiore.calculatorhistory, com.fiore.calculatorconverter
+Filename: debs/synced/CalculatorPlus/com.goddancing.calculatorplus_1.0.6_iphoneos-arm64e.deb
+Size: 133420
+MD5sum: d9c9989e38c5c7eee3a25dced7a7615e
+SHA1: e779a3275f8dfeef4dd75a7f437ecf8ef2cc5312
+SHA256: 13f729bfa81abd4b46b0fb082a89b04815b6dced54395fe3379cf70d7403e0a6
 Section: Tweaks
-Description: 适用于 iOS Apple Music 的歌词翻译与逐行/逐字歌词增强越狱插件。
+Description: 整合计算历史记录、单位/汇率换算与设置面板的 iOS 计算器增强插件，支持多汇率源与自动清理。
 Author: GodDancing
-Icon: https://raw.githubusercontent.com/GodDancing/TransLyric-Enhanced/main/icon.png
-Name: TransLyric Enhanced
-Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.translyric/info.json
+Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
+Name: CalculatorPlus
 
 Package: com.goddancing.translyric
 Version: 1.0.5
@@ -99,6 +116,25 @@ Size: 432500
 MD5sum: d9e2d332f0ea0093f2e85daca1139ebe
 SHA1: 814c4c8edb92fe379a56f0f55720ae49631f2584
 SHA256: 3eded0270f3d00070ea1e0a4a52fdc17adaafa8ff034c63d0557e4a2f72f2ddf
+Section: Tweaks
+Description: 适用于 iOS Apple Music 的歌词翻译与逐行/逐字歌词增强越狱插件。
+Author: GodDancing
+Icon: https://raw.githubusercontent.com/GodDancing/TransLyric-Enhanced/main/icon.png
+Name: TransLyric Enhanced
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.translyric/info.json
+
+Package: com.goddancing.translyric
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 1988
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.akeboshi.translyrics
+Filename: debs/synced/TransLyric-Enhanced/com.goddancing.translyric_1.0.5_iphoneos-arm64e.deb
+Size: 435650
+MD5sum: 7da4227f7bbaa495578708694a61bd37
+SHA1: d4c36cf462c48f095fa9961be51dba5fc17293ed
+SHA256: 80596639e42881edb8322b8dfa0e4b10fa9a72efcc8f52786dcacbd383751d07
 Section: Tweaks
 Description: 适用于 iOS Apple Music 的歌词翻译与逐行/逐字歌词增强越狱插件。
 Author: GodDancing
