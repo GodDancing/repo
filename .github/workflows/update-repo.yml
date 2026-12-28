@@ -1,0 +1,85 @@
+name: Update APT Repo
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'debs/**'
+      - 'Release'
+  schedule:
+    # 每天 UTC 04:00（北京时间 12:00）自动检查并同步各插件最新 Release
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      sync_releases:
+        description: '从 3 个插件仓库最新 Release 同步 .deb 到 debs/synced/'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  update-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Sync latest plugin releases
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.sync_releases == true)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          REPOS=(
+            "GodDancing/CalculatorPlus"
+            "GodDancing/TransLyric-Enhanced"
+            "GodDancing/AMCrossfade"
+          )
+
+          mkdir -p debs/synced debs/manual
+
+          # 临时下载验证，确保全部拉取成功再替换，避免误删旧包
+          TMP_DIR="$(mktemp -d)"
+          for repo in "${REPOS[@]}"; do
+            echo "==> Fetching latest release assets from $repo..."
+            slug="$(basename "$repo")"
+            mkdir -p "$TMP_DIR/$slug"
+            gh release download --repo "$repo" --pattern '*iphoneos-arm64*.deb' --dir "$TMP_DIR/$slug" || true
+            if compgen -G "$TMP_DIR/$slug/*.deb" > /dev/null; then
+              mkdir -p "debs/synced/$slug"
+              rm -f "debs/synced/$slug"/*.deb
+              cp "$TMP_DIR/$slug"/*.deb "debs/synced/$slug/"
+              ls -lh "debs/synced/$slug/"
+            else
+              echo "  [WARN] No arm64/arm64e .deb found in latest release of $repo"
+            fi
+          done
+          rm -rf "$TMP_DIR"
+
+      - name: Install dpkg-dev
+        run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 gzip
+
+      - name: Rebuild APT index (Packages / .bz2 / .gz)
+        run: |
+          set -euo pipefail
+          rm -f Packages Packages.bz2 Packages.gz
+          # 仅扫描 debs/synced 和 debs/manual 中的 .deb，保留多版本 (-m)
+          dpkg-scanpackages -m debs /dev/null > Packages
+          bzip2 -c9 Packages > Packages.bz2
+          gzip -c9 Packages > Packages.gz
+
+      - name: Commit & push changes
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add debs/ Packages Packages.bz2 Packages.gz
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update repo packages and APT index"
+            git push
+          fi
