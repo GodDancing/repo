@@ -1,0 +1,59 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#007AFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### CalculatorPlus\n\n整合计算历史记录、单位/汇率换算与独立设置面板的 iOS 计算器增强插件。\n\n#### 主要功能\n- 计算历史记录查看、复制与自动清理\n- 单位与汇率换算，支持多汇率源异步更新、本地缓存与回退\n- 常用单位收藏 / 取消收藏\n- 独立设置面板，支持中英文热切换\n\n#### 兼容范围\n- 最低系统：iOS 14.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub 开源仓库",
+          "action": "https://github.com/GodDancing/CalculatorPlus",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0.6"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.6",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个公开开源版本\n- 整合计算历史记录与单位/汇率换算\n- 支持多汇率源、本地缓存与自动回退\n- 支持常用单位收藏与中英文热切换",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
