@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GodDancing's Repo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #007aff;
+      --accent-hover: #0066d6;
+      --pill: #f0f0f5;
+      --pill-text: #424245;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #0a84ff;
+        --accent-hover: #409cff;
+        --pill: #2c2c2e;
+        --pill-text: #d1d1d6;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 40px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 16px;
+    }
+    .hero {
+      text-align: center;
+      padding: 36px 24px 30px;
+    }
+    .hero h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+    .btn-sileo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 280px;
+      padding: 13px 20px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .btn-sileo:hover { background: var(--accent-hover); }
+    .btn-sileo:active { transform: scale(0.98); }
+    .repo-url {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-all;
+    }
+    .section-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 24px 4px 10px;
+    }
+    .tweak-item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .tweak-item:first-child { padding-top: 2px; }
+    .tweak-item:last-child { border-bottom: none; padding-bottom: 2px; }
+    .tweak-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    .tweak-name {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .tweak-name a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .tweak-name a:hover { color: var(--accent); }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--pill-text);
+      background: var(--pill);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .tweak-desc {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .log-list {
+      list-style: none;
+      font-size: 13px;
+    }
+    .log-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+    }
+    .log-list li:last-child { border-bottom: none; padding-bottom: 2px; }
+    .log-list li:first-child { padding-top: 2px; }
+    .log-date {
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card hero">
+      <h1>GodDancing's Repo</h1>
+      <p>GodDancing 的开源 iOS 越狱插件源（Rootless / RootHide）</p>
+      <a class="btn-sileo" href="sileo://source/https://goddancing.github.io/repo/">
+        一键添加到 Sileo
+      </a>
+      <div class="repo-url">https://goddancing.github.io/repo/</div>
+    </section>
+
+    <div class="section-title">收录插件</div>
+    <section class="card">
+      <div class="tweak-item">
+        <div class="tweak-header">
+          <div class="tweak-name">
+            <a href="https://github.com/GodDancing/CalculatorPlus" target="_blank" rel="noopener">CalculatorPlus</a>
+          </div>
+          <span class="badge">v1.0.6</span>
+        </div>
+        <div class="tweak-desc">整合计算历史记录、单位/汇率换算与设置面板的 iOS 计算器增强插件，支持多汇率源与自动清理。</div>
+      </div>
+
+      <div class="tweak-item">
+        <div class="tweak-header">
+          <div class="tweak-name">
+            <a href="https://github.com/GodDancing/TransLyric-Enhanced" target="_blank" rel="noopener">TransLyric Enhanced</a>
+          </div>
+          <span class="badge">v1.0.5</span>
+        </div>
+        <div class="tweak-desc">适用于 Apple Music 的歌词翻译与逐行歌词增强越狱插件，支持网易云 / QQ / Apple 官方译文与逐字 TTML。</div>
+      </div>
+
+      <div class="tweak-item">
+        <div class="tweak-header">
+          <div class="tweak-name">
+            <a href="https://github.com/GodDancing/AMCrossfade" target="_blank" rel="noopener">AMCrossfade</a>
+          </div>
+          <span class="badge">v1.0.16</span>
+        </div>
+        <div class="tweak-desc">Apple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能，支持自动分析、手动模式与四种切歌渐变曲线。</div>
+      </div>
+    </section>
+
+    <div class="section-title">更新日志</div>
+    <section class="card">
+      <ul class="log-list">
+        <li>
+          <span class="log-date">2026-12-28</span>
+          <span>建站上线，首批收录 CalculatorPlus v1.0.6、TransLyric Enhanced v1.0.5、AMCrossfade v1.0.16（Rootless / RootHide）。</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <a href="https://github.com/GodDancing/repo" target="_blank" rel="noopener">GitHub</a> · 仅支持 Sileo（详情页使用 Sileo Native Depiction）
+    </footer>
+  </main>
+</body>
+</html>
