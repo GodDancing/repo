@@ -1,0 +1,60 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://raw.githubusercontent.com/GodDancing/TransLyric-Enhanced/main/banner.png",
+  "tintColor": "#FA2D48",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### TransLyric Enhanced\n\n适用于 iOS Apple Music 的歌词翻译与逐行/逐字歌词增强越狱插件。\n\n#### 主要功能\n- 支持网易云 / QQ 音乐 / Apple 官方译文与逐字 TTML 歌词\n- 单曲详情页支持手动搜词、预览并替换译文\n- 支持为单曲独立指定逐字 TTML 来源，与译文来源解耦\n- 支持长歌手名智能匹配与翻译缓存管理\n\n#### 安装后提示\n1. 执行 respring 或重启用户空间\n2. 彻底结束 Apple Music 后重新打开\n3. 在「设置 → TransLyric Enhanced」中开启插件\n4. 为了最佳视觉效果，建议手动开启设置中的和声样式\n\n#### 兼容范围\n- 开发与真机验证：iOS 16.5（RootHide）\n- 最低系统：iOS 14.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub 开源仓库",
+          "action": "https://github.com/GodDancing/TransLyric-Enhanced",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0.5"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.5",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增单曲手动搜词与译文替换（网易云 / QQ 音乐检索与预览）\n- 新增「单独设置 TTML 来源」，与译文来源解耦\n- QQ 音乐全面迁移至 `u.y.qq.com` 新接口，修复翻译源优先级问题\n- 缓存管理与设置页体验优化（无译文标签、平滑滚动、布局调整）\n- 优化长歌手名与多歌手协作串匹配命中率",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
