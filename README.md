@@ -20,6 +20,7 @@ GodDancing 的开源 iOS 越狱插件源（支持 Rootless `iphoneos-arm64` 与 
 - **BoringSSLCertFix** (`com.icraze.boringsslcertfix`, 仅 RootHide) — [GitHub](https://github.com/GodDancing/SecurityFixes-RootHide) / [上游](https://github.com/iCrazeiOS/BoringSSLCertFix)
 - **MobileBackupFix** (`com.icraze.mobilebackupfix`, 仅 RootHide) — [GitHub](https://github.com/GodDancing/SecurityFixes-RootHide) / [上游](https://github.com/iCrazeiOS/MobileBackupFix)
 - **MuseFK** (`com.goddancing.musefk`) — [GitHub](https://github.com/GodDancing/MuseFK)
+- **Hide2Sim** (`com.goddancing.hide2sim`) — 修改自搬运工源「隐藏副卡-Rootless」([byg.iosios.net](https://byg.iosios.net/))
 
 ## 更新方式
 
