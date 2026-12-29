@@ -140,6 +140,40 @@ Author: GodDancing
 Name: Hide2Sim
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.hide2sim/info.json
 
+Package: com.goddancing.musefk
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/synced/MuseFK/com.goddancing.musefk_1.3.0_iphoneos-arm64e.deb
+Size: 6580
+MD5sum: 1d33048faa4be731dcadb3b95bc65a9a
+SHA1: d72075f6f7dd98d92158fe4ba3189e6f9cf6659c
+SHA256: 4714a109ed9e38510becafc2d2e8fe9aa952262838be2369cc5b1684a6ff126a
+Section: Tweaks
+Description: 绕过 Muse from Meta 的 iOS 系统版本检测与更新提示弹窗。
+Author: GodDancing
+Name: MuseFK
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.musefk/info.json
+
+Package: com.goddancing.musefk
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/synced/MuseFK/com.goddancing.musefk_1.3.0_iphoneos-arm64.deb
+Size: 6638
+MD5sum: 49b3c09d95d2e806fe6f405093d4792f
+SHA1: f29529d1d3e228f2ad6962979ea73a8389aa11d3
+SHA256: 308c5b7aca20dff1f524583c92adb2257a6e9333d5976122c55af2647a0a01b8
+Section: Tweaks
+Description: 绕过 Muse from Meta 的 iOS 系统版本检测与更新提示弹窗。
+Author: GodDancing
+Name: MuseFK
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.musefk/info.json
+
 Package: com.goddancing.translyric
 Version: 1.0.5
 Architecture: iphoneos-arm64
