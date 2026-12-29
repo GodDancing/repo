@@ -1,3 +1,37 @@
+Package: com.goddancing.18icon
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 3812
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/manual/com.goddancing.18icon_1.0.0_iphoneos-arm64.deb
+Size: 698186
+MD5sum: 89310b0f8260b9a0ffc4c2bf31242079
+SHA1: eaf61b76c79aa7694c0f9e630f3683ad730f103d
+SHA256: 30b0ae65ddeeca7ae29411cb14bf69c268c1a4a3f53585b2e530e8b5bf7493de
+Section: Tweaks
+Description: Replace iOS 16/17 Control Center icons with iOS 18 style icons only. No layout, material, or functional modifications.
+Author: GodDancing
+Name: Control18icon
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.18icon/info.json
+
+Package: com.goddancing.18icon
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 3812
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/manual/com.goddancing.18icon_1.0.0_iphoneos-arm64e.deb
+Size: 697506
+MD5sum: 388a05284ec8f64ff05a69ce66bd1905
+SHA1: c5b977f0327c05db8cb5e6ab47eae145bea4eb55
+SHA256: 72be2c1261dfb3d4cbd270d46eb6aedc928c5ea2ab2c53f809eb11acae20ff99
+Section: Tweaks
+Description: Replace iOS 16/17 Control Center icons with iOS 18 style icons only. No layout, material, or functional modifications.
+Author: GodDancing
+Name: Control18icon
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.18icon/info.json
+
 Package: com.goddancing.amcrossfade
 Version: 1.0.16
 Architecture: iphoneos-arm64
