@@ -1,0 +1,59 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#007AFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Hide2Sim\n\n隐藏状态栏副卡信号运营商。\n\n#### 主要特点\n- 去除对多余应用的 tweak 注入，仅注入 `SpringBoard`\n- 加入 RootHide（`iphoneos-arm64e`）兼容，同时提供 Rootless（`iphoneos-arm64`）版本\n\n#### 来源说明\n- 修改自搬运工源「隐藏副卡-Rootless」（`byg.iosios.net.hidesim2.rootless`）\n- 原源地址：[https://byg.iosios.net/](https://byg.iosios.net/)\n\n#### 安装后提示\n1. 若先前安装了原版「隐藏副卡-Rootless」，安装本包会自动替换（已声明 `Conflicts`）\n2. 安装后执行 Respring 生效\n\n#### 兼容范围\n- 最低系统：iOS 14.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "原软件源（搬运工源）",
+          "action": "https://byg.iosios.net/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 初始收录（基于搬运工源「隐藏副卡-Rootless」修改）\n- 去除对多余应用的 tweak 注入，仅注入 `SpringBoard`\n- 新增 RootHide（`iphoneos-arm64e`）与 Rootless（`iphoneos-arm64`）双架构 Release 构建",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
