@@ -1,0 +1,53 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#007AFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Control18icon\n\n仅将 iOS 16/17 控制中心图标替换为 iOS 18 风格图标，不包含布局、材质或功能修改。\n\n#### 主要功能\n- 仅替换控制中心图标为 iOS 18 风格\n- 支持独立开关亮度、音量、手电筒、旋转锁定、低电量、录屏、计时器、镜像、静音、听歌识曲与连接模块的图标染色\n- 支持染色外观模式切换（自动 / 浅色 / 深色）\n\n#### 安装后提示\n1. 执行 respring\n2. 在设置 → Control18icon 中按需调整开关与染色模式\n\n#### 兼容范围\n- 系统版本：iOS 16.0 – 17.x\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）\n\n#### 致谢\n- 部分图标素材与方案参考自 `evgeniy558` 的 [ControlCenter18](https://repo.ya-ebal.mom/#/package/com.evgeniy558.controlcenter18)",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 初始版本发布，支持 Rootless 与 RootHide 双架构",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
