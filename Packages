@@ -70,6 +70,42 @@ Author: GodDancing
 Icon: https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png
 Name: CalculatorPlus
 
+Package: com.goddancing.hide2sim
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: byg.iosios.net.hidesim2.rootless
+Filename: debs/manual/com.goddancing.hide2sim_1.0.0_iphoneos-arm64e.deb
+Size: 3000
+MD5sum: a5f5c50ed511e10e4817c35fd81e0a02
+SHA1: 75d8065829b1482003b9624ab6ecadeabe91c57c
+SHA256: 4c63d5e54197d9f2dda45355fb3885d1126590ba0cdf53f39ef6f159c3599b58
+Section: Tweaks
+Description: 隐藏状态栏副卡信号运营商（仅注入 SpringBoard，适配 Rootless / RootHide；修改自搬运工源「隐藏副卡-Rootless」）
+Author: GodDancing
+Name: Hide2Sim
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.hide2sim/info.json
+
+Package: com.goddancing.hide2sim
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: byg.iosios.net.hidesim2.rootless
+Filename: debs/manual/com.goddancing.hide2sim_1.0.0_iphoneos-arm64.deb
+Size: 3060
+MD5sum: 138179b3e074464df374b3acad067e5e
+SHA1: bda12055b219e4d908174ad9c144df6fafcac141
+SHA256: fc59a45b060e5940109bb484ebee3aee2f18ffb447f38f0448cc75f5756bcb6b
+Section: Tweaks
+Description: 隐藏状态栏副卡信号运营商（仅注入 SpringBoard，适配 Rootless / RootHide；修改自搬运工源「隐藏副卡-Rootless」）
+Author: GodDancing
+Name: Hide2Sim
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.hide2sim/info.json
+
 Package: com.goddancing.translyric
 Version: 1.0.5
 Architecture: iphoneos-arm64
