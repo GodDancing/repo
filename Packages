@@ -1,22 +1,5 @@
 Package: com.goddancing.18icon
 Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: GodDancing
-Installed-Size: 3812
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
-Filename: debs/manual/com.goddancing.18icon_1.0.0_iphoneos-arm64.deb
-Size: 698186
-MD5sum: 89310b0f8260b9a0ffc4c2bf31242079
-SHA1: eaf61b76c79aa7694c0f9e630f3683ad730f103d
-SHA256: 30b0ae65ddeeca7ae29411cb14bf69c268c1a4a3f53585b2e530e8b5bf7493de
-Section: Tweaks
-Description: Replace iOS 16/17 Control Center icons with iOS 18 style icons only. No layout, material, or functional modifications.
-Author: GodDancing
-Name: Control18icon
-Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.18icon/info.json
-
-Package: com.goddancing.18icon
-Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: GodDancing
 Installed-Size: 3812
@@ -32,23 +15,22 @@ Author: GodDancing
 Name: Control18icon
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.18icon/info.json
 
-Package: com.goddancing.amcrossfade
-Version: 1.0.16
+Package: com.goddancing.18icon
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: GodDancing
-Installed-Size: 660
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16_iphoneos-arm64.deb
-Size: 101904
-MD5sum: 23308f6c0651590c68f3baa731db2fc0
-SHA1: c650fd818bd9a86801f7ebd7550b6451ea3c63a8
-SHA256: 096659d31fb814804526eac2d92e04f91276d86128d98ea5248b6f7dcbcd79dc
+Installed-Size: 3812
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/manual/com.goddancing.18icon_1.0.0_iphoneos-arm64.deb
+Size: 698186
+MD5sum: 89310b0f8260b9a0ffc4c2bf31242079
+SHA1: eaf61b76c79aa7694c0f9e630f3683ad730f103d
+SHA256: 30b0ae65ddeeca7ae29411cb14bf69c268c1a4a3f53585b2e530e8b5bf7493de
 Section: Tweaks
-Description: Apple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线。
+Description: Replace iOS 16/17 Control Center icons with iOS 18 style icons only. No layout, material, or functional modifications.
 Author: GodDancing
-Icon: https://raw.githubusercontent.com/GodDancing/AMCrossfade/main/icon.png
-Name: AMCrossfade
-Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.amcrossfade/info.json
+Name: Control18icon
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.18icon/info.json
 
 Package: com.goddancing.amcrossfade
 Version: 1.0.16
@@ -61,6 +43,24 @@ Size: 101938
 MD5sum: bc4f70a809717ec0bce6c5e9460d7338
 SHA1: 3f8f36408c8672d2e9ad294496feea77842cd384
 SHA256: feb7b4d8535f46ba68f1df49e9fac3be14b9d7298f3c09a25702f78f16fa4e71
+Section: Tweaks
+Description: Apple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线。
+Author: GodDancing
+Icon: https://raw.githubusercontent.com/GodDancing/AMCrossfade/main/icon.png
+Name: AMCrossfade
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.amcrossfade/info.json
+
+Package: com.goddancing.amcrossfade
+Version: 1.0.16
+Architecture: iphoneos-arm64
+Maintainer: GodDancing
+Installed-Size: 660
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/synced/AMCrossfade/com.goddancing.amcrossfade_1.0.16_iphoneos-arm64.deb
+Size: 101904
+MD5sum: 23308f6c0651590c68f3baa731db2fc0
+SHA1: c650fd818bd9a86801f7ebd7550b6451ea3c63a8
+SHA256: 096659d31fb814804526eac2d92e04f91276d86128d98ea5248b6f7dcbcd79dc
 Section: Tweaks
 Description: Apple Music 交叉渐入渐出插件：移植高系统版本的交叉渐入渐出功能，支持自动分析和手动模式，四种切歌渐变曲线。
 Author: GodDancing
@@ -106,24 +106,6 @@ Name: CalculatorPlus
 
 Package: com.goddancing.hide2sim
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: GodDancing
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: byg.iosios.net.hidesim2.rootless
-Filename: debs/manual/com.goddancing.hide2sim_1.0.0_iphoneos-arm64e.deb
-Size: 3000
-MD5sum: a5f5c50ed511e10e4817c35fd81e0a02
-SHA1: 75d8065829b1482003b9624ab6ecadeabe91c57c
-SHA256: 4c63d5e54197d9f2dda45355fb3885d1126590ba0cdf53f39ef6f159c3599b58
-Section: Tweaks
-Description: 隐藏状态栏副卡信号运营商（仅注入 SpringBoard，适配 Rootless / RootHide；修改自搬运工源「隐藏副卡-Rootless」）
-Author: GodDancing
-Name: Hide2Sim
-Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.hide2sim/info.json
-
-Package: com.goddancing.hide2sim
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: GodDancing
 Installed-Size: 168
@@ -134,6 +116,24 @@ Size: 3060
 MD5sum: 138179b3e074464df374b3acad067e5e
 SHA1: bda12055b219e4d908174ad9c144df6fafcac141
 SHA256: fc59a45b060e5940109bb484ebee3aee2f18ffb447f38f0448cc75f5756bcb6b
+Section: Tweaks
+Description: 隐藏状态栏副卡信号运营商（仅注入 SpringBoard，适配 Rootless / RootHide；修改自搬运工源「隐藏副卡-Rootless」）
+Author: GodDancing
+Name: Hide2Sim
+Sileodepiction: https://goddancing.github.io/repo/depictions/com.goddancing.hide2sim/info.json
+
+Package: com.goddancing.hide2sim
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: GodDancing
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: byg.iosios.net.hidesim2.rootless
+Filename: debs/manual/com.goddancing.hide2sim_1.0.0_iphoneos-arm64e.deb
+Size: 3000
+MD5sum: a5f5c50ed511e10e4817c35fd81e0a02
+SHA1: 75d8065829b1482003b9624ab6ecadeabe91c57c
+SHA256: 4c63d5e54197d9f2dda45355fb3885d1126590ba0cdf53f39ef6f159c3599b58
 Section: Tweaks
 Description: 隐藏状态栏副卡信号运营商（仅注入 SpringBoard，适配 Rootless / RootHide；修改自搬运工源「隐藏副卡-Rootless」）
 Author: GodDancing
@@ -247,17 +247,17 @@ Name: MobileBackupFix
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.icraze.mobilebackupfix/info.json
 
 Package: com.lf.hyperfloat
-Version: 1.0.8
-Architecture: iphoneos-arm64e
+Version: 1.0.9
+Architecture: iphoneos-arm64
 Maintainer: LF, GodDancing
-Installed-Size: 1080
+Installed-Size: 1180
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: byg.iosios.net.stheno, byg.iosios.net.o2pro, byg.iosios.net.appcardlite
-Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.0.8_iphoneos-arm64e.deb
-Size: 180272
-MD5sum: afce78de8d33ab2ba3bb680da93f0261
-SHA1: babd91eefe002258de20640e4ef8e4b316257dde
-SHA256: fd0685536b37a2831c5259a8078e826c42444491f11dfdb40f899ff7fc87da5f
+Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.0.9_iphoneos-arm64.deb
+Size: 205236
+MD5sum: e1964de8af8d1eb5e0818c2d8505d7ce
+SHA1: 9e14152b98b2f9a314535a18d3f07d7b1a122823
+SHA256: c92a468f28ab6412768af5adc1963ab61a386163ad57e0b4174a1c0ec1ce563d
 Section: Tweaks
 Homepage: https://github.com/LF-Repo/HyperFloat
 Description: 在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑，支持多小窗，迷你小窗，图标挂起。
@@ -267,17 +267,17 @@ Name: HyperFloat
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.lf.hyperfloat/info.json
 
 Package: com.lf.hyperfloat
-Version: 1.0.8
-Architecture: iphoneos-arm64
+Version: 1.0.9
+Architecture: iphoneos-arm64e
 Maintainer: LF, GodDancing
-Installed-Size: 1096
+Installed-Size: 1180
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: byg.iosios.net.stheno, byg.iosios.net.o2pro, byg.iosios.net.appcardlite
-Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.0.8_iphoneos-arm64.deb
-Size: 185162
-MD5sum: d25f900573985cf2d44d02371e049849
-SHA1: 1fd1f7db972407027cf781006a40b0b1eaab2269
-SHA256: f1c01dadc34b1e03b06c000a8b0194616b7c0af0acad24fc83a10bd8b44f4856
+Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.0.9_iphoneos-arm64e.deb
+Size: 201658
+MD5sum: 796f38cc97547019a7a757c53eb2c6f1
+SHA1: a9a8809bc5843f99b7f2d27d26c5d5d844879b1f
+SHA256: 0e50f5995298409e111b935ad4eabe70720d35c4b7aa9205d0fbbeaa665d344f
 Section: Tweaks
 Homepage: https://github.com/LF-Repo/HyperFloat
 Description: 在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑，支持多小窗，迷你小窗，图标挂起。
