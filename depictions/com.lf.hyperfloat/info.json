@@ -29,7 +29,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最新版本",
-          "text": "1.0.7"
+          "text": "1.0.8"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,6 +42,17 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.8",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增「禁用底部横条快速上滑关闭小窗」开关（默认关闭），开启后快速上滑也会挂起为迷你小窗\n- 新增「点击小药丸左右空白处缩小窗口」开关（默认关闭），点左侧空白缩至左迷你小窗，点右侧空白缩至右迷你小窗\n- 新增「小药丸轻拖到左右上角缩小窗口」开关（默认关闭），支持轻斜上甩与用力上甩快速挂起为迷你小窗\n- 顶部触控热区拆分为居中的「小药丸」与左右两段无重叠的「顶部拖动条」（宽度随普通小窗自适应，拖动/长按复用小药丸功能，1:1 同步红框预览）\n- 为设置页中全部重置 / 恢复默认操作增加二次确认弹窗\n- 补全 `GPL-3.0-or-later` 开源协议",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.7",
