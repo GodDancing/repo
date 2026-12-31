@@ -22,6 +22,7 @@ GodDancing 的开源 iOS 越狱插件源（支持 Rootless `iphoneos-arm64` 与 
 - **MuseFK** (`com.goddancing.musefk`) — [GitHub](https://github.com/GodDancing/MuseFK)
 - **Hide2Sim** (`com.goddancing.hide2sim`) — 修改自搬运工源「隐藏副卡-Rootless」([byg.iosios.net](https://byg.iosios.net/))
 - **Control18icon** (`com.goddancing.18icon`) — 仅将 iOS 16/17 控制中心图标替换为 iOS 18 风格（素材与方案参考自 [ControlCenter18](https://repo.ya-ebal.mom/#/package/com.evgeniy558.controlcenter18)）
+- **HyperFloat** (`com.lf.hyperfloat`) — [GitHub](https://github.com/LF-Repo/HyperFloat)（与 LF 共创）
 
 ## 更新方式
 

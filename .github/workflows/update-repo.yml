@@ -39,6 +39,7 @@ jobs:
             "GodDancing/AMCrossfade"
             "GodDancing/SecurityFixes-RootHide"
             "GodDancing/MuseFK"
+            "LF-Repo/HyperFloat"
           )
 
           mkdir -p debs/synced debs/manual

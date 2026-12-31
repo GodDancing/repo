@@ -1,0 +1,59 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#2563EB",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### HyperFloat\n\n在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑。\n\n#### 主要功能\n- **三种窗口形态**：支持正常小窗、迷你小窗、贴边小图标挂起，无缝流转\n- **多任务与横竖屏**：支持多小窗并行（1 至 8 个可调）、横屏浮窗与自由比例缩放\n- **多种呼出方式**：支持底部上滑手势、多任务后台长按、桌面图标长按菜单\n- **外观与手感定制**：支持圆角、迷你窗宽度、模糊背景、顶部小药丸按钮与触控热区调节\n- **日常使用兼容**：支持输入法适配、相机后台兼容、前台保活与自定义 Scene 托管\n\n#### 安装后提示\n1. 安装完成后执行 Respring\n2. 前往系统 **设置 -> HyperFloat** 按需配置\n\n#### 冲突提示\n- 与同类小窗插件（如 Stheno、O2Pro、AppCardLite）冲突，安装前请先卸载同类插件\n\n#### 兼容范围\n- 最低系统：iOS 15.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub 开源仓库",
+          "action": "https://github.com/LF-Repo/HyperFloat",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "LF, GodDancing"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最新版本",
+          "text": "1.0.7"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持架构",
+          "text": "Rootless / RootHide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.7",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 接入 GodDancing's Repo 自动同步（Rootless / RootHide）\n- 优化横竖屏浮窗位置映射、边距对齐与锁定比例缩放体验\n- 优化「关于」页面与顶部小药丸全屏图标细节",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
