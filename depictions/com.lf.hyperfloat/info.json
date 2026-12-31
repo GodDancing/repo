@@ -29,7 +29,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最新版本",
-          "text": "1.0.8"
+          "text": "1.0.9"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,6 +42,17 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.9",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增「通知打开小窗」功能（设置 → 通知打开小窗）：横幅通知与通知中心可分别独立配置点击或长按/下拉触发，支持选择默认展开浮窗或迷你小窗\n- 新增通知卡片原位形变展开动画，打开小窗时延迟淡入边框与控制栏，过渡更自然\n- 修复小窗划掉后收不到应用推送的问题\n- 修复横屏状态下打开小窗首帧双重旋转歪 90° 及坐标偏移问题：禁用底层自动旋转，按窗口 `interfaceOrientation` 计算增量旋转角与中心点，并在系统旋转后 0.8s 内忽略前台 App 滞后的旧方向回调",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.8",
