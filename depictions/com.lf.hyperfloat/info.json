@@ -29,7 +29,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最新版本",
-          "text": "1.0.9"
+          "text": "1.0.10"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,6 +42,17 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.10",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增「在通知中心保留小窗」与「在控制中心保留小窗」开关（默认开启）：关闭后下拉通知中心或控制中心时，小窗会同步平滑淡出隐藏，收起后自动恢复\n- 新增「双击迷你小窗全屏打开」开关（默认开启）及「双击判定时间」调节（0.05s～0.50s，默认 0.20s），并固定迷你小窗双击响应热区\n- 新增「多任务长按图标大小」调节（25%～200%，默认 100%），等比缩放多任务后台长按弹出的毛玻璃操作栏与图标\n- 新增「触控热区机制」切换（默认新版完全透明拦截 `hitTestsAsOpaque`，0 色差；保留旧版微透明遮罩 `alpha=0.01` 兼容选项）\n- 支持宿主机应用被上划结束（Scene 销毁）时自动关闭对应小窗\n- 移除设置项中多余的「长按弹出菜单」开关",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.9",
