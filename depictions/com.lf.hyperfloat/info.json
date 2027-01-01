@@ -29,7 +29,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最新版本",
-          "text": "1.0.10"
+          "text": "1.0.11"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,6 +42,17 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.11",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复在 iOS 15 下存在小窗时进入横屏会注销或进入安全模式的问题",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.10",
