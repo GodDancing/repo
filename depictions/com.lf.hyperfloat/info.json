@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### HyperFloat\n\n在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑。\n\n#### 主要功能\n- **三种窗口形态**：支持正常小窗、迷你小窗、贴边小图标挂起，无缝流转\n- **多任务与横竖屏**：支持多小窗并行（1 至 8 个可调）、横屏浮窗与自由比例缩放\n- **多种呼出方式**：支持底部上滑手势、多任务后台长按、桌面图标长按菜单\n- **外观与手感定制**：支持圆角、迷你窗宽度、模糊背景、顶部小药丸按钮与触控热区调节\n- **日常使用兼容**：支持输入法适配、相机后台兼容、前台保活与自定义 Scene 托管\n\n#### 安装后提示\n1. 安装完成后执行 Respring\n2. 前往系统 **设置 -> HyperFloat** 按需配置\n\n#### 冲突提示\n- 与同类小窗插件（如 Stheno、O2Pro、AppCardLite）冲突，安装前请先卸载同类插件\n\n#### 兼容范围\n- 最低系统：iOS 15.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
+          "markdown": "### HyperFloat\n\n在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑。\n\n#### 主要功能\n- **三种窗口形态**：支持正常小窗、迷你小窗、贴边小图标挂起，无缝流转\n- **多任务与横竖屏**：支持多小窗并行（1 至 8 个可调）、横屏浮窗与自由比例缩放\n- **多种呼出方式**：支持边缘侧边栏、底部上滑手势、多任务后台长按、桌面图标长按菜单\n- **外观与手感定制**：支持圆角、迷你窗宽度、模糊背景、顶部小药丸按钮与触控热区调节\n- **日常使用兼容**：支持输入法适配、相机后台兼容、前台保活与自定义 Scene 托管\n\n#### 安装后提示\n1. 安装完成后执行 Respring\n2. 前往系统 **设置 -> HyperFloat** 按需配置\n\n#### 冲突提示\n- 与同类小窗插件（如 Stheno、O2Pro、AppCardLite）冲突，安装前请先卸载同类插件\n\n#### 兼容范围\n- 最低系统：iOS 15.0\n- 支持架构：Rootless（`iphoneos-arm64`）、RootHide（`iphoneos-arm64e`）",
           "useSpacing": true
         },
         {
@@ -29,7 +29,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最新版本",
-          "text": "1.0.11"
+          "text": "1.1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -42,6 +42,17 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增「侧边栏设置」（HyperOS 同款边缘侧边栏，默认开启）：支持滑动边缘侧边条快速呼出小窗，提供位置锁定、侧边条长度/透明度/边距与可见应用数调节，以及侧边栏应用管理与自定义图标替换\n- 新增侧边栏横屏刘海 / 灵动岛挖孔避让适配：支持常见机型预设、自定义避让参数与实时范围预览，并优化屏幕旋转时侧边条的淡出淡入切换，避免随屏幕旋转飞移\n- 新增「启用小窗展开全屏动画」开关（默认开启）：小窗全屏打开时拦截系统启动动画并采用 iOS 原生展开动效，且不遮挡其他小窗；同步优化事务切换与方向锁定，避免切全屏时的裁切闪烁与双重旋转\n- 新增「启用新版小窗上滑关闭动画」开关（默认开启）：上滑关闭小窗采用惯性缩小渐隐动效\n- 新增「深色模式设置」：支持分别独立设置「侧边栏」与「窗口遮罩」的外观模式（自动 / 浅色 / 深色），实时生效\n- 优化底部横条上滑手感：改用渐进式橡皮筋阻尼并在回弹前同步 Scene 缩放比例\n- 修复应用冷启动唤醒小窗时因 FBScene 初始设置异常导致的首帧崩溃问题\n- 修复侧边栏与浮窗覆盖层触发系统自动旋转导致的双重旋转及横屏安全区偏移问题",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.11",
