@@ -247,17 +247,17 @@ Name: MobileBackupFix
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.icraze.mobilebackupfix/info.json
 
 Package: com.lf.hyperfloat
-Version: 1.0.11
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: LF, GodDancing
-Installed-Size: 1260
+Installed-Size: 1668
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: byg.iosios.net.stheno, byg.iosios.net.o2pro, byg.iosios.net.appcardlite
-Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.0.11_iphoneos-arm64.deb
-Size: 219874
-MD5sum: 92b378fd83102259f4b0025efdb2e117
-SHA1: 6facd1b352fd607866a934d37c82cc4bafc70463
-SHA256: cd93149a6ac4832f85014ffd725725a03939ec0cb2b47703cf8dc5acd71047b4
+Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.1.0_iphoneos-arm64.deb
+Size: 300048
+MD5sum: a43e1e32feb2befc1e727ca8f570cc2d
+SHA1: 4081ca4ce6a9ef7824d5403e07c97cc93b6d084e
+SHA256: c4d2f77e27501f209c6e4f4281246d9e08fcde18f1c907cc0aeec1f9204b4f55
 Section: Tweaks
 Homepage: https://github.com/LF-Repo/HyperFloat
 Description: 在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑，支持多小窗，迷你小窗，图标挂起。
@@ -267,17 +267,17 @@ Name: HyperFloat
 Sileodepiction: https://goddancing.github.io/repo/depictions/com.lf.hyperfloat/info.json
 
 Package: com.lf.hyperfloat
-Version: 1.0.11
+Version: 1.1.0
 Architecture: iphoneos-arm64e
 Maintainer: LF, GodDancing
-Installed-Size: 1260
+Installed-Size: 1668
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: byg.iosios.net.stheno, byg.iosios.net.o2pro, byg.iosios.net.appcardlite
-Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.0.11_iphoneos-arm64e.deb
-Size: 215952
-MD5sum: 5662f5ed21a8925869611617420cfc59
-SHA1: 5b52f40961fe5d39ffc03eaa0261d7ccf9f5212d
-SHA256: 5ac379dc7ae5f3a3d2e11e4a1fcab5af103ada208b3b63a761369cd60e220743
+Filename: debs/synced/HyperFloat/com.lf.hyperfloat_1.1.0_iphoneos-arm64e.deb
+Size: 296804
+MD5sum: 56418476dac4b6ec2b9c738d3eaec5af
+SHA1: 83ae9151eee3be204798954d0e44762c1b16f9d3
+SHA256: 36fd075885918c4801a3ec528432e62f26a9c6ce61591bd991973d326195b75f
 Section: Tweaks
 Homepage: https://github.com/LF-Repo/HyperFloat
 Description: 在 iPhone 上实现 HyperOS 同款小窗，完整还原自由小窗交互逻辑，支持多小窗，迷你小窗，图标挂起。
